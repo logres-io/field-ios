@@ -1,5 +1,5 @@
 import XCTest
-@testable import FlowCatalystFieldCore
+@testable import LogresFieldCore
 
 /// Port of WireFlowTest.kt (the enrolment, sign-in, act-as, PIN, logout and storage flows and their exact requests).
 final class WireFlowTests: XCTestCase {

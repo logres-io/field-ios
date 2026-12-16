@@ -1,5 +1,5 @@
 import XCTest
-@testable import FlowCatalystFieldCore
+@testable import LogresFieldCore
 
 /// Port of UnlockTest.kt.
 final class UnlockTests: XCTestCase {

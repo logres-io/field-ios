@@ -1,5 +1,5 @@
 import XCTest
-@testable import FlowCatalystFieldCore
+@testable import LogresFieldCore
 
 /// Port of RefreshAndInterceptorTest.kt. The OkHttp interceptor becomes `FieldSession.perform` (the same loop over
 /// `HTTPRequest` / `HTTPResponse`); the Apple target's URLRequest functions are thin wrappers around it.

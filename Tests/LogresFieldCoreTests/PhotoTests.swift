@@ -1,5 +1,5 @@
 import XCTest
-@testable import FlowCatalystFieldCore
+@testable import LogresFieldCore
 
 /// The worker's own photo: the session's worker fields, getPhoto, setPhoto, removePhoto and the platform's refusals.
 final class PhotoTests: XCTestCase {

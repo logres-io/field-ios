@@ -4,7 +4,7 @@ import CryptoKit
 #else
 import Crypto
 #endif
-@testable import FlowCatalystFieldCore
+@testable import LogresFieldCore
 
 /// The DER vectors of clients/field-react-native/ios/Tests/FcFieldDerTests/DerSignatureTests.swift (the Kotlin
 /// library has no DER test of its own), plus signatures from a real P-256 key in place of Keychain ones.

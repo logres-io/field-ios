@@ -1,6 +1,6 @@
 import Foundation
 import XCTest
-@testable import FlowCatalystFieldCore
+@testable import LogresFieldCore
 
 /// Unlock keys (docs/field-unlock-keys-spec.md section 12) against a fake platform that verifies the key proof and the
 /// assertion as the real one does, with software keys behind the Secure Enclave's interface and a fake prompt.

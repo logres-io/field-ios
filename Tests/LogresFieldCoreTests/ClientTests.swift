@@ -1,5 +1,5 @@
 import XCTest
-@testable import FlowCatalystFieldCore
+@testable import LogresFieldCore
 
 /// The client the worker belongs to, read from the access token's claims.
 final class ClientTests: XCTestCase {

@@ -1,5 +1,5 @@
 import XCTest
-@testable import FlowCatalystFieldCore
+@testable import LogresFieldCore
 
 /// Port of DpopProofTest.kt: verifies proofs the way a server would (signature against the embedded jwk, claims, thumbprint).
 final class DpopProofTests: XCTestCase {

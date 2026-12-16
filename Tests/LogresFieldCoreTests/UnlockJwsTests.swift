@@ -1,6 +1,6 @@
 import Foundation
 import XCTest
-@testable import FlowCatalystFieldCore
+@testable import LogresFieldCore
 
 /// The unlock-key signer against the platform's byte vectors (api/field-fixtures/unlock.json). Port of UnlockJwsTest.kt.
 /// The package is also published on its own, without the repository's fixtures: then these tests are skipped.

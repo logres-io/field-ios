@@ -5,9 +5,9 @@ import CryptoKit
 #else
 import Crypto
 #endif
-@testable import FlowCatalystFieldCore
+@testable import LogresFieldCore
 
-// Port of clients/field-android/src/test/kotlin/io/flowcatalyst/field/TestSupport.kt, with an in-memory network in
+// Port of clients/field-android/src/test/kotlin/io/logres/field/TestSupport.kt, with an in-memory network in
 // place of MockWebServer and a virtual clock in place of kotlinx-coroutines-test.
 
 let BASE_TIME: Int64 = 1_800_000_000_000
@@ -468,7 +468,7 @@ final class SoftUnlockKeys: UnlockKeyProvider, @unchecked Sendable {
 
     func prepare(alias: String) throws -> PreparedSignature {
         guard let k = keys.value[alias], !invalidated.value.contains(alias) else {
-            throw FcFieldError(code: "KEY_INVALIDATED", message: "gone")
+            throw LogresFieldError(code: "KEY_INVALIDATED", message: "gone")
         }
         return SoftSignature(key: k)
     }

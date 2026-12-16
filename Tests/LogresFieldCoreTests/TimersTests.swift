@@ -1,5 +1,5 @@
 import XCTest
-@testable import FlowCatalystFieldCore
+@testable import LogresFieldCore
 
 /// Port of TimersTest.kt. Time is virtual: `TestClock.advance` wakes the session's timer tasks in deadline order.
 final class TimersTests: XCTestCase {
